@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme {
+  --color-green: #cdd6d0;
+  --color-blue: #296eb4;
+  --color-orange: #ff9f1c;
+  --color-red: #ba5624;
+  --color-white: #f4f4f4;
+  --color-pink: #e0cece;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-green);
+  padding: 0 10% 0 10%;
+}
